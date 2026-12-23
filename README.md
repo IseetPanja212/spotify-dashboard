@@ -21,7 +21,8 @@ The data is saved inside the file.
 
 ## How it was made
 
-- **Python** and the Spotify Web API added the album covers to the song data.
+- **The data** is the Most Streamed Spotify Songs 2024 dataset from Kaggle.
+- **Python** and the Spotify Web API added the album covers. The script is [`add_album_covers.py`](add_album_covers.py).
 - **DAX** measures work out the totals and the highest scoring track.
 - **Power BI** puts it on one page with linked filters.
 
